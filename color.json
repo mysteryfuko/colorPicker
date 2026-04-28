@@ -1,0 +1,566 @@
+[
+    {
+        "name": "黑色",
+        "en": "Black",
+        "rgb": [0, 0, 0],
+        "hex": "#000000"
+    },
+    {
+        "name": "白色",
+        "en": "White",
+        "rgb": [255, 255, 255],
+        "hex": "#FFFFFF"
+    },
+    {
+        "name": "正红",
+        "en": "Red",
+        "rgb": [255, 0, 0],
+        "hex": "#FF0000"
+    },
+    {
+        "name": "正绿",
+        "en": "Lime",
+        "rgb": [0, 255, 0],
+        "hex": "#00FF00"
+    },
+    {
+        "name": "正蓝",
+        "en": "Blue",
+        "rgb": [0, 0, 255],
+        "hex": "#0000FF"
+    },
+    {
+        "name": "纯黄",
+        "en": "Yellow",
+        "rgb": [255, 255, 0],
+        "hex": "#FFFF00"
+    },
+    {
+        "name": "青色",
+        "en": "Cyan",
+        "rgb": [0, 255, 255],
+        "hex": "#00FFFF"
+    },
+    {
+        "name": "品红",
+        "en": "Magenta",
+        "rgb": [255, 0, 255],
+        "hex": "#FF00FF"
+    },
+    {
+        "name": "中灰",
+        "en": "Gray",
+        "rgb": [128, 128, 128],
+        "hex": "#808080"
+    },
+    {
+        "name": "银色",
+        "en": "Silver",
+        "rgb": [192, 192, 192],
+        "hex": "#C0C0C0"
+    },
+    {
+        "name": "深红",
+        "en": "DarkRed",
+        "rgb": [139, 0, 0],
+        "hex": "#8B0000"
+    },
+    {
+        "name": "砖红",
+        "en": "FireBrick",
+        "rgb": [178, 34, 34],
+        "hex": "#B22222"
+    },
+    {
+        "name": "绯红",
+        "en": "Crimson",
+        "rgb": [220, 20, 60],
+        "hex": "#DC143C"
+    },
+    {
+        "name": "番茄红",
+        "en": "Tomato",
+        "rgb": [255, 99, 71],
+        "hex": "#FF6347"
+    },
+    {
+        "name": "珊瑚红",
+        "en": "Coral",
+        "rgb": [255, 127, 80],
+        "hex": "#FF7F50"
+    },
+    {
+        "name": "橙红",
+        "en": "OrangeRed",
+        "rgb": [255, 69, 0],
+        "hex": "#FF4500"
+    },
+    {
+        "name": "酒红",
+        "en": "Maroon",
+        "rgb": [128, 0, 0],
+        "hex": "#800000"
+    },
+    {
+        "name": "樱桃红",
+        "en": "Cherry",
+        "rgb": [210, 4, 45],
+        "hex": "#D2042D"
+    },
+    {
+        "name": "浅红",
+        "en": "LightCoral",
+        "rgb": [240, 128, 128],
+        "hex": "#F08080"
+    },
+    {
+        "name": "浅粉",
+        "en": "Pink",
+        "rgb": [255, 192, 203],
+        "hex": "#FFC0CB"
+    },
+    {
+        "name": "亮粉",
+        "en": "HotPink",
+        "rgb": [255, 105, 180],
+        "hex": "#FF69B4"
+    },
+    {
+        "name": "深粉",
+        "en": "DeepPink",
+        "rgb": [255, 20, 147],
+        "hex": "#FF1493"
+    },
+    {
+        "name": "藕粉",
+        "en": "PalePink",
+        "rgb": [250, 218, 221],
+        "hex": "#FADADD"
+    },
+    {
+        "name": "裸粉",
+        "en": "BabyPink",
+        "rgb": [244, 194, 194],
+        "hex": "#F4C2C2"
+    },
+    {
+        "name": "豆沙粉",
+        "en": "DustyRose",
+        "rgb": [221, 160, 221],
+        "hex": "#DDA0DD"
+    },
+    {
+        "name": "标准橙",
+        "en": "Orange",
+        "rgb": [255, 165, 0],
+        "hex": "#FFA500"
+    },
+    {
+        "name": "深橙",
+        "en": "DarkOrange",
+        "rgb": [255, 140, 0],
+        "hex": "#FF8C00"
+    },
+    {
+        "name": "浅橙",
+        "en": "LightOrange",
+        "rgb": [255, 204, 153],
+        "hex": "#FFCC99"
+    },
+    {
+        "name": "南瓜色",
+        "en": "Pumpkin",
+        "rgb": [255, 117, 24],
+        "hex": "#FF7518"
+    },
+    {
+        "name": "金色",
+        "en": "Gold",
+        "rgb": [255, 215, 0],
+        "hex": "#FFD700"
+    },
+    {
+        "name": "浅黄",
+        "en": "LightYellow",
+        "rgb": [255, 255, 224],
+        "hex": "#FFFFE0"
+    },
+    {
+        "name": "芥末黄",
+        "en": "Mustard",
+        "rgb": [222, 178, 11],
+        "hex": "#DEB20B"
+    },
+    {
+        "name": "柠檬黄",
+        "en": "Lemon",
+        "rgb": [255, 250, 205],
+        "hex": "#FFFACD"
+    },
+    {
+        "name": "土黄",
+        "en": "Khaki",
+        "rgb": [240, 230, 140],
+        "hex": "#F0E68C"
+    },
+    {
+        "name": "深绿",
+        "en": "DarkGreen",
+        "rgb": [0, 100, 0],
+        "hex": "#006400"
+    },
+    {
+        "name": "草绿",
+        "en": "LawnGreen",
+        "rgb": [124, 252, 0],
+        "hex": "#7CFC00"
+    },
+    {
+        "name": "春绿",
+        "en": "SpringGreen",
+        "rgb": [0, 255, 127],
+        "hex": "#00FF7F"
+    },
+    {
+        "name": "海绿",
+        "en": "SeaGreen",
+        "rgb": [46, 139, 87],
+        "hex": "#2E8B57"
+    },
+    {
+        "name": "橄榄绿",
+        "en": "Olive",
+        "rgb": [128, 128, 0],
+        "hex": "#808000"
+    },
+    {
+        "name": "抹茶绿",
+        "en": "Matcha",
+        "rgb": [147, 197, 114],
+        "hex": "#93C572"
+    },
+    {
+        "name": "薄荷绿",
+        "en": "Mint",
+        "rgb": [152, 251, 152],
+        "hex": "#98FB98"
+    },
+    {
+        "name": "森林绿",
+        "en": "ForestGreen",
+        "rgb": [34, 139, 34],
+        "hex": "#228B22"
+    },
+    {
+        "name": "翠绿",
+        "en": "Emerald",
+        "rgb": [80, 200, 120],
+        "hex": "#50C878"
+    },
+    {
+        "name": "灰绿",
+        "en": "Sage",
+        "rgb": [188, 206, 183],
+        "hex": "#BCCEB7"
+    },
+    {
+        "name": "浅青",
+        "en": "LightCyan",
+        "rgb": [224, 255, 255],
+        "hex": "#E0FFFF"
+    },
+    {
+        "name": "水蓝",
+        "en": "Aqua",
+        "rgb": [0, 255, 255],
+        "hex": "#00FFFF"
+    },
+    {
+        "name": "湖蓝",
+        "en": "Turquoise",
+        "rgb": [64, 224, 208],
+        "hex": "#40E0D0"
+    },
+    {
+        "name": "青蓝",
+        "en": "Teal",
+        "rgb": [0, 128, 128],
+        "hex": "#008080"
+    },
+    {
+        "name": "孔雀蓝",
+        "en": "Peacock",
+        "rgb": [0, 166, 189],
+        "hex": "#00A6BD"
+    },
+    {
+        "name": "深蓝",
+        "en": "DarkBlue",
+        "rgb": [0, 0, 139],
+        "hex": "#00008B"
+    },
+    {
+        "name": "宝蓝",
+        "en": "RoyalBlue",
+        "rgb": [65, 105, 225],
+        "hex": "#4169E1"
+    },
+    {
+        "name": "天蓝",
+        "en": "SkyBlue",
+        "rgb": [135, 206, 235],
+        "hex": "#87CEEB"
+    },
+    {
+        "name": "钢蓝",
+        "en": "SteelBlue",
+        "rgb": [70, 130, 180],
+        "hex": "#4682B4"
+    },
+    {
+        "name": "藏青",
+        "en": "Navy",
+        "rgb": [0, 0, 128],
+        "hex": "#000080"
+    },
+    {
+        "name": "浅蓝",
+        "en": "LightBlue",
+        "rgb": [173, 216, 230],
+        "hex": "#ADD8E6"
+    },
+    {
+        "name": "雾霾蓝",
+        "en": "HazeBlue",
+        "rgb": [119, 145, 167],
+        "hex": "#7791A7"
+    },
+    {
+        "name": "牛仔蓝",
+        "en": "Denim",
+        "rgb": [21, 96, 189],
+        "hex": "#1560BD"
+    },
+    {
+        "name": "纯紫",
+        "en": "Purple",
+        "rgb": [128, 0, 128],
+        "hex": "#800080"
+    },
+    {
+        "name": "靛蓝",
+        "en": "Indigo",
+        "rgb": [75, 0, 130],
+        "hex": "#4B0082"
+    },
+    {
+        "name": "紫罗兰",
+        "en": "Violet",
+        "rgb": [238, 130, 238],
+        "hex": "#EE82EE"
+    },
+    {
+        "name": "薰衣草",
+        "en": "Lavender",
+        "rgb": [230, 230, 250],
+        "hex": "#E6E6FA"
+    },
+    {
+        "name": "浅紫",
+        "en": "Lilac",
+        "rgb": [204, 153, 255],
+        "hex": "#CC99FF"
+    },
+    {
+        "name": "葡萄紫",
+        "en": "Grape",
+        "rgb": [91, 47, 125],
+        "hex": "#5B2F7D"
+    },
+    {
+        "name": "暗紫",
+        "en": "DarkViolet",
+        "rgb": [148, 0, 211],
+        "hex": "#9400D3"
+    },
+    {
+        "name": "棕色",
+        "en": "Brown",
+        "rgb": [165, 42, 42],
+        "hex": "#A52A2A"
+    },
+    {
+        "name": "巧克力",
+        "en": "Chocolate",
+        "rgb": [210, 105, 30],
+        "hex": "#D2691E"
+    },
+    {
+        "name": "赭石",
+        "en": "Sienna",
+        "rgb": [160, 82, 45],
+        "hex": "#A0522D"
+    },
+    {
+        "name": "浅褐",
+        "en": "Tan",
+        "rgb": [210, 180, 140],
+        "hex": "#D2B48C"
+    },
+    {
+        "name": "卡其",
+        "en": "Khaki",
+        "rgb": [195, 176, 145],
+        "hex": "#C3B091"
+    },
+    {
+        "name": "胡桃色",
+        "en": "Walnut",
+        "rgb": [95, 65, 45],
+        "hex": "#5F412D"
+    },
+    {
+        "name": "摩卡",
+        "en": "Mocha",
+        "rgb": [112, 80, 64],
+        "hex": "#705040"
+    },
+    {
+        "name": "超浅灰",
+        "en": "ExtraLightGray",
+        "rgb": [245, 245, 245],
+        "hex": "#F5F5F5"
+    },
+    {
+        "name": "极浅灰",
+        "en": "Gainsboro",
+        "rgb": [220, 220, 220],
+        "hex": "#DCDCDC"
+    },
+    {
+        "name": "浅灰",
+        "en": "LightGray",
+        "rgb": [211, 211, 211],
+        "hex": "#D3D3D3"
+    },
+    {
+        "name": "中浅灰",
+        "en": "SilverGray",
+        "rgb": [184, 184, 184],
+        "hex": "#B8B8B8"
+    },
+    {
+        "name": "中深灰",
+        "en": "DimGray",
+        "rgb": [105, 105, 105],
+        "hex": "#696969"
+    },
+    {
+        "name": "深灰",
+        "en": "DarkGray",
+        "rgb": [64, 64, 64],
+        "hex": "#404040"
+    },
+    {
+        "name": "炭灰",
+        "en": "Charcoal",
+        "rgb": [54, 54, 54],
+        "hex": "#363636"
+    },
+    {
+        "name": "近黑灰",
+        "en": "Jet",
+        "rgb": [28, 28, 28],
+        "hex": "#1C1C1C"
+    },
+    {
+        "name": "马卡龙粉",
+        "en": "MacaronPink",
+        "rgb": [255, 183, 197],
+        "hex": "#FFB7C5"
+    },
+    {
+        "name": "马卡龙黄",
+        "en": "MacaronYellow",
+        "rgb": [255, 239, 186],
+        "hex": "#FFEFBA"
+    },
+    {
+        "name": "马卡龙绿",
+        "en": "MacaronGreen",
+        "rgb": [181, 239, 196],
+        "hex": "#B5EFC4"
+    },
+    {
+        "name": "马卡龙蓝",
+        "en": "MacaronBlue",
+        "rgb": [175, 225, 240],
+        "hex": "#AFE1F0"
+    },
+    {
+        "name": "马卡龙紫",
+        "en": "MacaronPurple",
+        "rgb": [216, 199, 240],
+        "hex": "#D8C7F0"
+    },
+    {
+        "name": "莫兰迪粉",
+        "en": "MorandiPink",
+        "rgb": [194, 178, 182],
+        "hex": "#C2B2B6"
+    },
+    {
+        "name": "莫兰迪绿",
+        "en": "MorandiGreen",
+        "rgb": [173, 189, 172],
+        "hex": "#ADBDAC"
+    },
+    {
+        "name": "莫兰迪蓝",
+        "en": "MorandiBlue",
+        "rgb": [157, 178, 192],
+        "hex": "#9DB2C0"
+    },
+    {
+        "name": "莫兰迪紫",
+        "en": "MorandiPurple",
+        "rgb": [179, 166, 183],
+        "hex": "#B3A6B7"
+    },
+    {
+        "name": "莫兰迪灰",
+        "en": "MorandiGray",
+        "rgb": [162, 166, 164],
+        "hex": "#A2A6A4"
+    },
+    {
+        "name": "黄金色",
+        "en": "BrightGold",
+        "rgb": [250, 200, 0],
+        "hex": "#FAC800"
+    },
+    {
+        "name": "古铜色",
+        "en": "Bronze",
+        "rgb": [184, 115, 51],
+        "hex": "#B87333"
+    },
+    {
+        "name": "青铜色",
+        "en": "Copper",
+        "rgb": [140, 102, 67],
+        "hex": "#8C6643"
+    },
+    {
+        "name": "铂金",
+        "en": "Platinum",
+        "rgb": [229, 228, 226],
+        "hex": "#E5E4E2"
+    },
+    {
+        "name": "冷银",
+        "en": "ColdSilver",
+        "rgb": [170, 176, 182],
+        "hex": "#AAB0B6"
+    }
+]
